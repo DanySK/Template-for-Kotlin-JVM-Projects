@@ -1,3 +1,9 @@
+## [0.1.48](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/compare/0.1.47...0.1.48) (2026-12-30)
+
+### Documentation
+
+* **deps:** update plugin dokka to v2.3.1 ([#1430](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1430)) ([d8924f1](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/d8924f103a16cb4ff166f9dde317aca54f0cdf31))
+
 ## [0.1.47](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/compare/0.1.46...0.1.47) (2026-12-30)
 
 ### Dependency updates
