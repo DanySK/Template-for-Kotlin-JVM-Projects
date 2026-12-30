@@ -1,3 +1,41 @@
+## [0.1.46](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/compare/0.1.45...0.1.46) (2026-12-30)
+
+### Dependency updates
+
+* **deps:** update dependency org.mockito:mockito-core to v5.25.0 ([#1424](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1424)) ([de81117](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/de81117b44a52ff6ca517404e7890cc9191f92ba))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.159 ([#1421](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1421)) ([7940cec](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/7940cec87779c6818e88c1b662a5747862f1fa4d))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#1423](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1423)) ([ff7ea33](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/ff7ea3338cf4188e50039361736020bd989f575b))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#1428](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1428)) ([01bceec](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/01bceec5e3e95322df79e24dd5c90c704b8b5330))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([#1433](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1433)) ([eb36888](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/eb368880d64d5dd2bba29a0333bf2bc9b2e6b661))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([#1434](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1434)) ([d880f85](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/d880f85c62ab419325533c306ea71ec4ec190240))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.166 ([#1437](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1437)) ([8f290f1](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/8f290f14b884e77287e24acfb2c41a2b936c24ea))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([#1438](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1438)) ([25fcfb6](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/25fcfb6b98f93b47ec0cbd8bcd0042815239b2ce))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.168 ([#1443](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1443)) ([2d2d158](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/2d2d15857d64db9a133333451cf8499fcf8bcc99))
+* **deps:** update kotest to v6.3.0 ([#1435](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1435)) ([8293088](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/829308845731741d4cf3085a83fb2ed94a9db9a8))
+* **deps:** update node.js to 26.14 ([#1427](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1427)) ([f6f4be8](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/f6f4be8d3395c3281ba8952263ceb5e323912e16))
+* **deps:** update node.js to 26.15 ([#1432](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1432)) ([f1692e4](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/f1692e4672d7336df1269696ea13f3be1526ec72))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#1429](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1429)) ([7bb0cbb](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/7bb0cbbf38e6b049ff759e932f84605d4c068d2c))
+* **deps:** update plugin org.danilopianini.gradle-pre-commit-git-hooks to v2.1.24 ([#1387](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1387)) ([56a920e](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/56a920e1fb56da99db16792d777889dc176ab10e))
+* **deps:** update plugin publishoncentral to v9.3.3 ([#1422](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1422)) ([22f15be](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/22f15be4f1284523861fec8eaa44c2592998ed36))
+
+### Documentation
+
+* rewrite the readme ([f59613a](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/f59613aeba0f69e63ef8640b994c2d1a38d12e45))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#1425](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1425)) ([db989a8](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/db989a83cc361a118d28259ea5a3e978d459cc01))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.53 ([#1439](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1439)) ([91b041b](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/91b041b1213922f38bcc5fb78ce31354826f6749))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.54 ([#1440](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1440)) ([e1321ec](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/e1321ece4f6d25674d46043929d366869b346e3b))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.1.0 ([#1442](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1442)) ([400b3d1](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/400b3d127b48aa0a4cc30e621b839b7b4832af51))
+* drop the lock files ([c11638f](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/c11638fba22264337c3ece665f54db7571edc53d))
+* fail the success gate when a required job is cancelled ([#1441](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1441)) ([274b438](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/274b438a24b40c84e44fa9692c78ec7d8d8124f1))
+* run macOS builds only on master ([0e8708b](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/0e8708b1e32b0bad17d0af35f4b949a6f33d2a63))
+
+### General maintenance
+
+* add agent instructions ([712eac3](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/712eac3ef08f520e688df262aca972c5d03e3ec2))
+
 ## [0.1.45](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/compare/0.1.44...0.1.45) (2026-11-15)
 
 ### Dependency updates
