@@ -1,3 +1,11 @@
+## [0.1.47](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/compare/0.1.46...0.1.47) (2026-12-30)
+
+### Dependency updates
+
+* **core-deps:** update dependency org.jetbrains.kotlin.jvm to v2.5.0 ([#1426](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1426)) ([bd37c39](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/bd37c396c6833da0ae570aa8855da54d4d09190b))
+* **deps:** update gradle to v9.7.0 ([#1371](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1371)) ([f43a215](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/f43a215e00fc0415f4f86b65436990ec5840bbfc))
+* **deps:** update plugin multijvmtesting to v4.5.6 ([#1378](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/issues/1378)) ([9b6dc7a](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/commit/9b6dc7a8052ed3e791675d70faece7af6bf47cc2))
+
 ## [0.1.46](https://github.com/DanySK/Template-for-Kotlin-JVM-Projects/compare/0.1.45...0.1.46) (2026-12-30)
 
 ### Dependency updates
